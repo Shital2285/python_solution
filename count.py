@@ -1,0 +1,6 @@
+thistuple=(1,2,3,4,1,2)
+a=thistuple.count(1)
+print(a)
+thistuple=(1,2,3,4,1)
+a=thistuple.index(2)
+print(a)

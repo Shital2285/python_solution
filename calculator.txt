@@ -1,0 +1,261 @@
+Please select operation -
+1. Add
+2. Subtract
+3. Multiply
+4. Divide
+Select operations form 1, 2, 3, 4 : 1
+Enter first number : 15
+Enter second number : 14
+15 + 14 = 29
+
+
+
+
+
+
+
+# Python program for simple calculator
+ 
+# Function to add two numbers
+def add(num1, num2):
+    return num1 + num2
+ 
+# Function to subtract two numbers
+def subtract(num1, num2):
+    return num1 - num2
+ 
+# Function to multiply two numbers
+def multiply(num1, num2):
+    return num1 * num2
+ 
+# Function to divide two numbers
+def divide(num1, num2):
+    return num1 / num2
+ 
+print("Please select operation -\n" \
+        "1. Add\n" \
+        "2. Subtract\n" \
+        "3. Multiply\n" \
+        "4. Divide\n")
+ 
+ 
+# Take input from the user
+select = int(input("Select operations form 1, 2, 3, 4 :"))
+ 
+number_1 = int(input("Enter first number: "))
+number_2 = int(input("Enter second number: "))
+ 
+if select == 1:
+    print(number_1, "+", number_2, "=",
+                    add(number_1, number_2))
+ 
+elif select == 2:
+    print(number_1, "-", number_2, "=",
+                    subtract(number_1, number_2))
+ 
+elif select == 3:
+    print(number_1, "*", number_2, "=",
+                    multiply(number_1, number_2))
+ 
+elif select == 4:
+    print(number_1, "/", number_2, "=",
+                    divide(number_1, number_2))
+else:
+    print("Invalid input")
+
+
+
+
+
+
+
+
+
+
+print("Enter Marks Obtained in 5 Subjects: ")
+markOne = int(input())
+markTwo = int(input())
+markThree = int(input())
+markFour = int(input())
+markFive = int(input())
+
+tot = markOne+markTwo+markThree+markFour+markFive
+avg = tot/5
+
+if avg>=91 and avg<=100:
+    print("Your Grade is A1")
+elif avg>=81 and avg<91:
+    print("Your Grade is A2")
+elif avg>=71 and avg<81:
+    print("Your Grade is B1")
+elif avg>=61 and avg<71:
+    print("Your Grade is B2")
+elif avg>=51 and avg<61:
+    print("Your Grade is C1")
+elif avg>=41 and avg<51:
+    print("Your Grade is C2")
+elif avg>=33 and avg<41:
+    print("Your Grade is D")
+elif avg>=21 and avg<33:
+    print("Your Grade is E1")
+elif avg>=0 and avg<21:
+    print("Your Grade is E2")
+else:
+    print("Invalid Input!")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Python Program to Make a Simple Calculator
+Create a simple calculator which can perform basic arithmetic operations like addition, subtraction, multiplication, or division depending upon the user input. Approach :
+
+User chooses the desired operation. Options 1, 2, 3, and 4 are valid.
+Two numbers are taken and an if…elif…else branching is used to execute a particular section.
+Using functions add(), subtract(), multiply() and divide() evaluate respective operations.
+
+
+
+
+
+
+
+
+Before we start writing the program, let's understand the grading system. The grading system is based on the marks obtained by the student. The grades are assigned as follows:
+
+A (>=90)
+B (80-89)
+C (70-79)
+D (60-69)
+E (50-59)
+F (<50)
+
+
+Table of Contents
+
+Understanding the Grading System
+Writing the Python Program
+Testing the Program
+
+
+
+we will learn how to write a Python program to read marks and assign a grade to a student. We will use the switch case statement to assign grades based on the marks obtained by the student. The grading system will be as follows: A (>=90), B (80-89), C (70-79), D (60-69), E (50-59), F (<50).
+
+
+
+
+
+
+
+
+
+
+Problem Statement
+Given students details, marks in 5 subjects and we have to find student's grade.
+
+In this program, we are taking student name, roll number and marks in 5 subjects and calculating student's grade based on the percentage and printing the all details.
+
+To calculate a student's grade using a Python program, you can simply input the student's details like roll number, name, and marks in specified subjects (here, in our examples - we are reading marks in 5 subjects). And, based on the given marks in the subjects, you can calculate the percentage and find and print the grade as per the below-given conditions:
+
+Grades based on the percentage:
+
+If the percentage is >=85, then the grade will be "S".
+If the percentage is >=75, then the grade will be "A".
+If the percentage is >=65, then the grade will be "B".
+If the percentage is >=55, then the grade will be "C".
+If the percentage is >=50, then the grade will be "D".
+Approaches to Calculate Student's Grade in Python
+There are two approaches that we are using in this tutorial:
+
+Using Simple Approach
+Using Class and Object Approach
+1. Calculate Student's Grade Using Simple Approach
+In this approach, you can simply input the specified values and then calculate the total marks and percentage. Finally, write the conditions to check and print the grade.
+
+Python Program to Calculate Student's Grade Using Simple Approach
+# input values
+roll = int(input("Enter Roll: "))
+name = input("Enter Name: ")
+print("Enter marks of 5 subjects: ")
+marks = []
+for i in range(5):
+    marks.append(int(input("Subject " + str(i + 1) + ": ")))
+
+# Find total
+total = 0
+for x in marks:
+    total += x
+
+# Find percentage
+per = total / 5
+
+# Find Grade
+if per >= 85:
+    grade = "S"
+elif per >= 75:
+    grade = "A"
+elif per >= 65:
+    grade = "B"
+elif per >= 55:
+    grade = "C"
+elif per >= 50:
+    grade = "D"
+else:
+    grade = "F"
+
+# Print all details
+print("Roll Number:", roll)
+print("Name:", name)
+print("Marks:")
+for x in marks:
+    print(x)
+print("Grade:", grade)
+Output:
+
+Enter Roll: 101
+Enter Name: Prem
+Enter marks of 5 subjects: 
+Subject 1: 78
+Subject 2: 86
+Subject 3: 78
+Subject 4: 67
+Subject 5: 98
+Roll Number: 101
+Name: Prem
+Marks:
+78
+86
+78
+67
+98
+Grade: A
+
+
+
+
+
+
+
+
+
+
+This program figures out and prints a student's grade based on the marks they got in five subjects that the user enters at run time.
+
+To calculate the grade of students in Python, you have to ask the user to enter marks obtained in five subjects. Now, add up all the marks and figure out the average to find the student's grade based on the average marks they got, as shown in the program below:
+
+The following Python program asks the user to enter marks obtained in five subjects to calculate and print the student's grade:
+
+print("Enter Marks Obtained in 5 Subjects: ")

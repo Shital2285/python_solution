@@ -1,0 +1,33 @@
+roll = int(input("Enter Roll: "))
+name = input("Enter Name: ")
+print("Enter Marks Obtained in 5 Subjects: ")
+markOne = int(input("Enter 1st subject mark:"))
+markTwo = int(input("Enter 2nd subject mark:"))
+markThree = int(input("Enter 3rd subject mark:"))
+markFour = int(input("Enter 4th subject mark:"))
+markFive = int(input("Enter 5th subject mark:"))
+
+tot = markOne+markTwo+markThree+markFour+markFive
+avg = tot/5
+
+if avg>=91 and avg<=100:
+    print("Your Grade is A1")
+elif avg>=81 and avg<91:
+    print("Your Grade is A2")
+elif avg>=71 and avg<81:
+    print("Your Grade is B1")
+elif avg>=61 and avg<71:
+    print("Your Grade is B2")
+elif avg>=51 and avg<61:
+    print("Your Grade is C1")
+elif avg>=41 and avg<51:
+    print("Your Grade is C2")
+elif avg>=33 and avg<41:
+    print("Your Grade is D")
+elif avg>=21 and avg<33:
+    print("Your Grade is E1")
+elif avg>=0 and avg<21:
+    print("Your Grade is E2")
+else:
+    print("Invalid Input!")
+ 
